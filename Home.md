@@ -2,7 +2,7 @@ Welcome to the demo wiki!
 # TITLE
 It is just a demo.
 
-## 测试
+## test
 Just For Code.
 Just Do IT.
 
